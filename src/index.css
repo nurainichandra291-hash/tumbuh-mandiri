@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-cream: #FAF9F5;
+  --color-sage-50: #F1F6F2;
+  --color-sage-100: #E2ECE4;
+  --color-sage-200: #C8DCCD;
+  --color-sage-600: #3D6B52;
+  --color-sage-700: #2F5741;
+  --color-softblue-50: #EFF6FB;
+  --color-softblue-200: #CFE2F0;
+  --color-softblue-700: #2D6488;
+  --color-peach-50: #FDF4EE;
+  --color-peach-200: #F2DACB;
+  --color-peach-700: #9A5233;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF9F5;
+    color: #1F2924;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .print-report {
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix TUMBUH MANDIRI",
+  "description": "Sistem Evaluasi Kemandirian Anak Usia Dini — Setiap Anak Bertumbuh, Setiap Kemandirian Terpantau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

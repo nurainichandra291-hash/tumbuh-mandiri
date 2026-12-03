@@ -1,0 +1,1110 @@
+{
+  "students": [
+    {
+      "id": "std-arkan",
+      "name": "Arkan Pratama",
+      "gender": "Laki-laki",
+      "group": "Kelompok B1",
+      "ageLabel": "5 tahun 8 bulan",
+      "parentName": "Bapak Hendra & Ibu Ratna",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-alif",
+      "name": "Muhammad Alif",
+      "gender": "Laki-laki",
+      "group": "Kelompok B1",
+      "ageLabel": "5 tahun 10 bulan",
+      "parentName": "Bapak Yusuf & Ibu Aminah",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-rafa",
+      "name": "Rafa Aditya",
+      "gender": "Laki-laki",
+      "group": "Kelompok B1",
+      "ageLabel": "5 tahun 6 bulan",
+      "parentName": "Bapak Dimas & Ibu Wulan",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-zidan",
+      "name": "Zidan Fathur",
+      "gender": "Laki-laki",
+      "group": "Kelompok B1",
+      "ageLabel": "6 tahun 0 bulan",
+      "parentName": "Bapak Fajar & Ibu Lestari",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-danish",
+      "name": "Danish Putra",
+      "gender": "Laki-laki",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 7 bulan",
+      "parentName": "Bapak Aditya & Ibu Nita",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-rayyan",
+      "name": "Rayyan Akbar",
+      "gender": "Laki-laki",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 9 bulan",
+      "parentName": "Bapak Rizki & Ibu Maya",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-farhan",
+      "name": "Farhan Maulana",
+      "gender": "Laki-laki",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 11 bulan",
+      "parentName": "Bapak Agus & Ibu Rina",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-naufal",
+      "name": "Naufal Rizky",
+      "gender": "Laki-laki",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 5 bulan",
+      "parentName": "Bapak Arif & Ibu Dewi",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-aisyah",
+      "name": "Aisyah Putri",
+      "gender": "Perempuan",
+      "group": "Kelompok B1",
+      "ageLabel": "5 tahun 9 bulan",
+      "parentName": "Bapak Budi & Ibu Siti",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-naura",
+      "name": "Naura Safitri",
+      "gender": "Perempuan",
+      "group": "Kelompok B1",
+      "ageLabel": "5 tahun 7 bulan",
+      "parentName": "Bapak Ilham & Ibu Kartika",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-zahra",
+      "name": "Zahra Aulia",
+      "gender": "Perempuan",
+      "group": "Kelompok B1",
+      "ageLabel": "6 tahun 1 bulan",
+      "parentName": "Bapak Anton & Ibu Nadia",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-alya",
+      "name": "Alya Ramadhani",
+      "gender": "Perempuan",
+      "group": "Kelompok B1",
+      "ageLabel": "5 tahun 8 bulan",
+      "parentName": "Bapak Eko & Ibu Fitri",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-kayla",
+      "name": "Kayla Maharani",
+      "gender": "Perempuan",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 10 bulan",
+      "parentName": "Bapak Surya & Ibu Indah",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-syifa",
+      "name": "Syifa Nabila",
+      "gender": "Perempuan",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 6 bulan",
+      "parentName": "Bapak Taufik & Ibu Putri",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-amira",
+      "name": "Amira Zahwa",
+      "gender": "Perempuan",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 11 bulan",
+      "parentName": "Bapak Dedi & Ibu Lina",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    },
+    {
+      "id": "std-hana",
+      "name": "Hana Kirana",
+      "gender": "Perempuan",
+      "group": "Kelompok B2",
+      "ageLabel": "5 tahun 8 bulan",
+      "parentName": "Bapak Bagus & Ibu Sari",
+      "createdAt": "2026-07-15T08:00:00.000Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "eval-std-arkan-2026-12-02",
+      "studentId": "std-arkan",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Arkan menunjukkan kemandirian yang sangat baik minggu ini. Ia selalu sigap memakai sepatu sendiri dan bahkan membantu temannya merapikan balok kayu setelah jam bermain selesai.",
+      "homeTip": "Pertahankan kebiasaan baik di rumah dengan memberi kesempatan Arkan menyiapkan tas dan botol minumnya sendiri setiap malam.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-arkan-2026-11-25",
+      "studentId": "std-arkan",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Arkan menunjukkan kemandirian yang sangat baik minggu ini. Ia selalu sigap memakai sepatu sendiri dan bahkan membantu temannya merapikan balok kayu setelah jam bermain selesai. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Pertahankan kebiasaan baik di rumah dengan memberi kesempatan Arkan menyiapkan tas dan botol minumnya sendiri setiap malam.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-arkan-2026-11-18",
+      "studentId": "std-arkan",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Arkan menunjukkan kemandirian yang sangat baik minggu ini. Ia selalu sigap memakai sepatu sendiri dan bahkan membantu temannya merapikan balok kayu setelah jam bermain selesai. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Pertahankan kebiasaan baik di rumah dengan memberi kesempatan Arkan menyiapkan tas dan botol minumnya sendiri setiap malam.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-alif-2026-12-02",
+      "studentId": "std-alif",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Alif sangat tertib dalam rutinitas kebersihan diri. Saat waktu makan tiba, ia langsung mengantre mencuci tangan dengan sabun tanpa perlu diingatkan guru.",
+      "homeTip": "Ajak Alif memilih pakaian dan merapikan sepatunya di rak khusus agar rasa tanggung jawabnya semakin kuat.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-alif-2026-11-25",
+      "studentId": "std-alif",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Alif sangat tertib dalam rutinitas kebersihan diri. Saat waktu makan tiba, ia langsung mengantre mencuci tangan dengan sabun tanpa perlu diingatkan guru. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Ajak Alif memilih pakaian dan merapikan sepatunya di rak khusus agar rasa tanggung jawabnya semakin kuat.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-alif-2026-11-18",
+      "studentId": "std-alif",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Alif sangat tertib dalam rutinitas kebersihan diri. Saat waktu makan tiba, ia langsung mengantre mencuci tangan dengan sabun tanpa perlu diingatkan guru. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Ajak Alif memilih pakaian dan merapikan sepatunya di rak khusus agar rasa tanggung jawabnya semakin kuat.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-rafa-2026-12-02",
+      "studentId": "std-rafa",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "MB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "MB"
+      },
+      "teacherNote": "Rafa sudah terampil membuka kotak bekal dan memakai sepatunya sendiri. Saat bermain balok, sesekali ia masih perlu diingatkan dengan lembut untuk mengembalikan mainan ke keranjang.",
+      "homeTip": "Jadikan kegiatan merapikan mainan di rumah sebagai permainan berhitung bersama agar terasa menyenangkan bagi Rafa.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-rafa-2026-11-25",
+      "studentId": "std-rafa",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "MB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "MB"
+      },
+      "teacherNote": "Rafa sudah terampil membuka kotak bekal dan memakai sepatunya sendiri. Saat bermain balok, sesekali ia masih perlu diingatkan dengan lembut untuk mengembalikan mainan ke keranjang. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Jadikan kegiatan merapikan mainan di rumah sebagai permainan berhitung bersama agar terasa menyenangkan bagi Rafa.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-rafa-2026-11-18",
+      "studentId": "std-rafa",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "MB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "MB"
+      },
+      "teacherNote": "Rafa sudah terampil membuka kotak bekal dan memakai sepatunya sendiri. Saat bermain balok, sesekali ia masih perlu diingatkan dengan lembut untuk mengembalikan mainan ke keranjang. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Jadikan kegiatan merapikan mainan di rumah sebagai permainan berhitung bersama agar terasa menyenangkan bagi Rafa.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-zidan-2026-12-02",
+      "studentId": "std-zidan",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Zidan memiliki fokus yang sangat baik saat menuntaskan tugas prakarya. Ia juga percaya diri menyampaikan keinginannya dengan kata-kata yang sopan kepada guru dan teman.",
+      "homeTip": "Berikan tugas kecil di rumah seperti menyiram tanaman atau menata meja makan sederhana untuk melatih inisiatifnya.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-zidan-2026-11-25",
+      "studentId": "std-zidan",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Zidan memiliki fokus yang sangat baik saat menuntaskan tugas prakarya. Ia juga percaya diri menyampaikan keinginannya dengan kata-kata yang sopan kepada guru dan teman. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Berikan tugas kecil di rumah seperti menyiram tanaman atau menata meja makan sederhana untuk melatih inisiatifnya.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-zidan-2026-11-18",
+      "studentId": "std-zidan",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Zidan memiliki fokus yang sangat baik saat menuntaskan tugas prakarya. Ia juga percaya diri menyampaikan keinginannya dengan kata-kata yang sopan kepada guru dan teman. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Berikan tugas kecil di rumah seperti menyiram tanaman atau menata meja makan sederhana untuk melatih inisiatifnya.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-danish-2026-12-02",
+      "studentId": "std-danish",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Danish semakin percaya diri dalam berinteraksi dan sabar menunggu giliran saat mencuci tangan. Untuk merekatkan tali sepatu dan menutup tas, ia masih sesekali meminta bantuan ringan.",
+      "homeTip": "Latih motorik halus Danish di rumah dengan aktivitas mengancingkan baju atau merekatkan perekat sepatu secara perlahan.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-danish-2026-11-25",
+      "studentId": "std-danish",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Danish semakin percaya diri dalam berinteraksi dan sabar menunggu giliran saat mencuci tangan. Untuk merekatkan tali sepatu dan menutup tas, ia masih sesekali meminta bantuan ringan. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Latih motorik halus Danish di rumah dengan aktivitas mengancingkan baju atau merekatkan perekat sepatu secara perlahan.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-danish-2026-11-18",
+      "studentId": "std-danish",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Danish semakin percaya diri dalam berinteraksi dan sabar menunggu giliran saat mencuci tangan. Untuk merekatkan tali sepatu dan menutup tas, ia masih sesekali meminta bantuan ringan. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Latih motorik halus Danish di rumah dengan aktivitas mengancingkan baju atau merekatkan perekat sepatu secara perlahan.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-rayyan-2026-12-02",
+      "studentId": "std-rayyan",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Rayyan sangat antusias merapikan buku cerita ke rak perpustakaan mini kelas. Ia juga teliti menjaga barang pribadinya agar tidak tertukar dengan milik teman.",
+      "homeTip": "Berikan pujian spesifik atas ketelitian Rayyan saat membereskan perlengkapan belajar di rumah.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-rayyan-2026-11-25",
+      "studentId": "std-rayyan",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Rayyan sangat antusias merapikan buku cerita ke rak perpustakaan mini kelas. Ia juga teliti menjaga barang pribadinya agar tidak tertukar dengan milik teman. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Berikan pujian spesifik atas ketelitian Rayyan saat membereskan perlengkapan belajar di rumah.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-rayyan-2026-11-18",
+      "studentId": "std-rayyan",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Rayyan sangat antusias merapikan buku cerita ke rak perpustakaan mini kelas. Ia juga teliti menjaga barang pribadinya agar tidak tertukar dengan milik teman. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Berikan pujian spesifik atas ketelitian Rayyan saat membereskan perlengkapan belajar di rumah.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-farhan-2026-12-02",
+      "studentId": "std-farhan",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Farhan selalu menampakkan sikap peduli dengan membantu teman yang kesulitan membawa tas atau merapikan kursi. Kemandirian hariannya berkembang sangat baik.",
+      "homeTip": "Libatkan Farhan dalam rutinitas akhir pekan keluarga seperti membereskan kamar tidur bersama.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-farhan-2026-11-25",
+      "studentId": "std-farhan",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Farhan selalu menampakkan sikap peduli dengan membantu teman yang kesulitan membawa tas atau merapikan kursi. Kemandirian hariannya berkembang sangat baik. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Libatkan Farhan dalam rutinitas akhir pekan keluarga seperti membereskan kamar tidur bersama.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-farhan-2026-11-18",
+      "studentId": "std-farhan",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Farhan selalu menampakkan sikap peduli dengan membantu teman yang kesulitan membawa tas atau merapikan kursi. Kemandirian hariannya berkembang sangat baik. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Libatkan Farhan dalam rutinitas akhir pekan keluarga seperti membereskan kamar tidur bersama.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-naufal-2026-12-02",
+      "studentId": "std-naufal",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "MB"
+      },
+      "teacherNote": "Naufal berani mengungkapkan keinginannya dengan bahasa yang baik dan mampu mencuci tangan dengan benar. Saat kegiatan berpindah, ia masih perlu arahan ringan untuk menuntaskan tugasnya.",
+      "homeTip": "Gunakan pengingat waktu yang lembut di rumah, misalnya memberi aba-aba 5 menit sebelum selesai bermain.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-naufal-2026-11-25",
+      "studentId": "std-naufal",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "MB"
+      },
+      "teacherNote": "Naufal berani mengungkapkan keinginannya dengan bahasa yang baik dan mampu mencuci tangan dengan benar. Saat kegiatan berpindah, ia masih perlu arahan ringan untuk menuntaskan tugasnya. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Gunakan pengingat waktu yang lembut di rumah, misalnya memberi aba-aba 5 menit sebelum selesai bermain.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-naufal-2026-11-18",
+      "studentId": "std-naufal",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "MB"
+      },
+      "teacherNote": "Naufal berani mengungkapkan keinginannya dengan bahasa yang baik dan mampu mencuci tangan dengan benar. Saat kegiatan berpindah, ia masih perlu arahan ringan untuk menuntaskan tugasnya. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Gunakan pengingat waktu yang lembut di rumah, misalnya memberi aba-aba 5 menit sebelum selesai bermain.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-aisyah-2026-12-02",
+      "studentId": "std-aisyah",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Aisyah konsisten menjalankan seluruh rutinitas pagi dengan mandiri, mulai dari melepas dan menata sepatu di rak hingga mencuci tangan dengan langkah yang tepat.",
+      "homeTip": "Terus beri ruang bagi Aisyah untuk membuat pilihan sederhana sendiri, seperti memilih menu bekal sehatnya.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-aisyah-2026-11-25",
+      "studentId": "std-aisyah",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Aisyah konsisten menjalankan seluruh rutinitas pagi dengan mandiri, mulai dari melepas dan menata sepatu di rak hingga mencuci tangan dengan langkah yang tepat. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Terus beri ruang bagi Aisyah untuk membuat pilihan sederhana sendiri, seperti memilih menu bekal sehatnya.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-aisyah-2026-11-18",
+      "studentId": "std-aisyah",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Aisyah konsisten menjalankan seluruh rutinitas pagi dengan mandiri, mulai dari melepas dan menata sepatu di rak hingga mencuci tangan dengan langkah yang tepat. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Terus beri ruang bagi Aisyah untuk membuat pilihan sederhana sendiri, seperti memilih menu bekal sehatnya.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-naura-2026-12-02",
+      "studentId": "std-naura",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Naura sangat rapi ketika mengembalikan alat gambar dan mainan ke tempat semula. Ia juga mulai terbiasa menutup botol minum dengan rapat agar tidak tumpah di dalam tas.",
+      "homeTip": "Apresiasi usaha Naura setiap kali ia menata meja belajarnya sendiri di rumah.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-naura-2026-11-25",
+      "studentId": "std-naura",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Naura sangat rapi ketika mengembalikan alat gambar dan mainan ke tempat semula. Ia juga mulai terbiasa menutup botol minum dengan rapat agar tidak tumpah di dalam tas. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Apresiasi usaha Naura setiap kali ia menata meja belajarnya sendiri di rumah.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-naura-2026-11-18",
+      "studentId": "std-naura",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Naura sangat rapi ketika mengembalikan alat gambar dan mainan ke tempat semula. Ia juga mulai terbiasa menutup botol minum dengan rapat agar tidak tumpah di dalam tas. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Apresiasi usaha Naura setiap kali ia menata meja belajarnya sendiri di rumah.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-zahra-2026-12-02",
+      "studentId": "std-zahra",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Zahra menunjukkan kemandirian matang sesuai usianya. Ia tekun menyelesaikan kegiatan menggunting dan menempel hingga selesai serta senang membantu teman sebangkunya.",
+      "homeTip": "Dorong Zahra untuk menceritakan kembali aktivitas mandirinya di sekolah saat makan malam bersama.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-zahra-2026-11-25",
+      "studentId": "std-zahra",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Zahra menunjukkan kemandirian matang sesuai usianya. Ia tekun menyelesaikan kegiatan menggunting dan menempel hingga selesai serta senang membantu teman sebangkunya. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Dorong Zahra untuk menceritakan kembali aktivitas mandirinya di sekolah saat makan malam bersama.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-zahra-2026-11-18",
+      "studentId": "std-zahra",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Zahra menunjukkan kemandirian matang sesuai usianya. Ia tekun menyelesaikan kegiatan menggunting dan menempel hingga selesai serta senang membantu teman sebangkunya. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Dorong Zahra untuk menceritakan kembali aktivitas mandirinya di sekolah saat makan malam bersama.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-alya-2026-12-02",
+      "studentId": "std-alya",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "MB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Alya sangat terampil merawat kebersihan diri dan selalu rapi menyimpan bekalnya. Dalam menyampaikan keinginan di depan kelompok besar, ia terus berlatih agar semakin berani.",
+      "homeTip": "Sering-seringlah mengajak Alya berdiskusi ringan di rumah dan dengarkan pendapatnya dengan penuh perhatian.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-alya-2026-11-25",
+      "studentId": "std-alya",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "MB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Alya sangat terampil merawat kebersihan diri dan selalu rapi menyimpan bekalnya. Dalam menyampaikan keinginan di depan kelompok besar, ia terus berlatih agar semakin berani. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Sering-seringlah mengajak Alya berdiskusi ringan di rumah dan dengarkan pendapatnya dengan penuh perhatian.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-alya-2026-11-18",
+      "studentId": "std-alya",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Sari Dewi, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "MB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Alya sangat terampil merawat kebersihan diri dan selalu rapi menyimpan bekalnya. Dalam menyampaikan keinginan di depan kelompok besar, ia terus berlatih agar semakin berani. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Sering-seringlah mengajak Alya berdiskusi ringan di rumah dan dengarkan pendapatnya dengan penuh perhatian.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-kayla-2026-12-02",
+      "studentId": "std-kayla",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Kayla sangat cekatan menata sepatu, merapikan tas, dan mengantre dengan sabar. Ia menjadi contoh positif bagi teman-temannya di Kelompok B2.",
+      "homeTip": "Beri tanggung jawab ringan di rumah seperti merawat barang kesayangannya agar karakter mandirinya makin terjaga.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-kayla-2026-11-25",
+      "studentId": "std-kayla",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Kayla sangat cekatan menata sepatu, merapikan tas, dan mengantre dengan sabar. Ia menjadi contoh positif bagi teman-temannya di Kelompok B2. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Beri tanggung jawab ringan di rumah seperti merawat barang kesayangannya agar karakter mandirinya makin terjaga.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-kayla-2026-11-18",
+      "studentId": "std-kayla",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Kayla sangat cekatan menata sepatu, merapikan tas, dan mengantre dengan sabar. Ia menjadi contoh positif bagi teman-temannya di Kelompok B2. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Beri tanggung jawab ringan di rumah seperti merawat barang kesayangannya agar karakter mandirinya makin terjaga.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-syifa-2026-12-02",
+      "studentId": "std-syifa",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Syifa sabar menunggu giliran dan rajin mencuci tangan memakai sabun. Untuk merapikan ritsleting tas ransel yang penuh, ia sesekali masih membutuhkan bantuan.",
+      "homeTip": "Beri kesempatan Syifa berlatih membuka dan menutup tas sekolahnya sendiri tanpa terburu-buru di pagi hari.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-syifa-2026-11-25",
+      "studentId": "std-syifa",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Syifa sabar menunggu giliran dan rajin mencuci tangan memakai sabun. Untuk merapikan ritsleting tas ransel yang penuh, ia sesekali masih membutuhkan bantuan. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Beri kesempatan Syifa berlatih membuka dan menutup tas sekolahnya sendiri tanpa terburu-buru di pagi hari.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-syifa-2026-11-18",
+      "studentId": "std-syifa",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSH",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BB",
+        "inisiatif_membantu": "BSH"
+      },
+      "teacherNote": "Syifa sabar menunggu giliran dan rajin mencuci tangan memakai sabun. Untuk merapikan ritsleting tas ransel yang penuh, ia sesekali masih membutuhkan bantuan. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Beri kesempatan Syifa berlatih membuka dan menutup tas sekolahnya sendiri tanpa terburu-buru di pagi hari.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-amira-2026-12-02",
+      "studentId": "std-amira",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Amira memiliki inisiatif tinggi dalam menjaga kerapian kelas dan sangat komunikatif saat meminta izin atau bantuan dengan bahasa yang santun.",
+      "homeTip": "Libatkan Amira dalam menyusun jadwal kegiatan akhir pekan sederhana agar keterampilan merencanakannya terasah.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-amira-2026-11-25",
+      "studentId": "std-amira",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSB",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Amira memiliki inisiatif tinggi dalam menjaga kerapian kelas dan sangat komunikatif saat meminta izin atau bantuan dengan bahasa yang santun. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Libatkan Amira dalam menyusun jadwal kegiatan akhir pekan sederhana agar keterampilan merencanakannya terasah.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-amira-2026-11-18",
+      "studentId": "std-amira",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "MB",
+        "menyiapkan_perlengkapan": "BSB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSB",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Amira memiliki inisiatif tinggi dalam menjaga kerapian kelas dan sangat komunikatif saat meminta izin atau bantuan dengan bahasa yang santun. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Libatkan Amira dalam menyusun jadwal kegiatan akhir pekan sederhana agar keterampilan merencanakannya terasah.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-hana-2026-12-02",
+      "studentId": "std-hana",
+      "date": "2026-12-02",
+      "periodLabel": "Pekan 1 Desember 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "BSH",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "BSH",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Hana sangat senang merapikan buku dan balok kayu bersama teman-temannya. Kebiasaan mencuci tangan dan membereskan alat makan dilakukan dengan konsisten.",
+      "homeTip": "Ajak Hana menyiapkan pakaian sekolahnya sendiri sebelum tidur agar pagi hari berjalan lebih tenang dan mandiri.",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-hana-2026-11-25",
+      "studentId": "std-hana",
+      "date": "2026-11-25",
+      "periodLabel": "Pekan 4 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSB",
+        "menyiapkan_perlengkapan": "MB",
+        "mengantre_giliran": "BSH",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Hana sangat senang merapikan buku dan balok kayu bersama teman-temannya. Kebiasaan mencuci tangan dan membereskan alat makan dilakukan dengan konsisten. Dibanding pekan sebelumnya, perkembangan konsistensi anak terlihat semakin mantap.",
+      "homeTip": "Ajak Hana menyiapkan pakaian sekolahnya sendiri sebelum tidur agar pagi hari berjalan lebih tenang dan mandiri.",
+      "updatedAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "eval-std-hana-2026-11-18",
+      "studentId": "std-hana",
+      "date": "2026-11-18",
+      "periodLabel": "Pekan 3 November 2026",
+      "teacherName": "Ibu Melati Kusuma, S.Pd",
+      "scores": {
+        "memakai_sepatu": "MB",
+        "mencuci_tangan": "BSB",
+        "merapikan_mainan": "BSH",
+        "menyiapkan_perlengkapan": "BSH",
+        "mengantre_giliran": "MB",
+        "mengungkapkan_kebutuhan": "BSH",
+        "menuntaskan_kegiatan": "MB",
+        "inisiatif_membantu": "BSB"
+      },
+      "teacherNote": "Hana sangat senang merapikan buku dan balok kayu bersama teman-temannya. Kebiasaan mencuci tangan dan membereskan alat makan dilakukan dengan konsisten. Anak menunjukkan semangat belajar mandiri selama kegiatan pagi di kelas.",
+      "homeTip": "Ajak Hana menyiapkan pakaian sekolahnya sendiri sebelum tidur agar pagi hari berjalan lebih tenang dan mandiri.",
+      "updatedAt": "2026-11-18T10:30:00.000Z"
+    }
+  ]
+}
